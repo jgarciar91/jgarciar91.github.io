@@ -5,148 +5,218 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Javier García-huidobro — Product Designer</title>
   <meta name="description" content="Portafolio de Javier García-huidobro: dirección de proyecto y diseño de experiencia.">
+  <meta name="theme-color" content="#02040d">
+  <script>(function(d){d.add('js');try{if(!sessionStorage.v2&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash)d.add('loading');sessionStorage.v2=1}catch(_){}})(document.documentElement.classList)</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
-<body class="home">
-  <header>
-    <nav class="nav" aria-label="Principal">
-      <a href="index.html" aria-current="page">Home</a>
-      <details class="menu">
-        <summary>Menú</summary>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">Sobre mí</a></li>
-        </ul>
-      </details>
-    </nav>
-    <div class="hero">
-      <h1 class="name">Javier<br>García-<br>huidobro.</h1>
-      <p class="role">Dirección de proyecto<br>&amp; diseño de experiencia.</p>
-      <svg class="star" viewBox="-16 -16 32 32" stroke="currentColor" stroke-width="5.5" aria-hidden="true"><path d="M0-16V16M-13.9-8L13.9 8M-13.9 8L13.9-8"/></svg>
-    </div>
-  </header>
+<body id="inicio">
+  <a class="skip" href="#proyectos">Saltar a los proyectos</a>
+  <div class="loader" aria-hidden="true"><img src="img/banco-ripley-2.jpg" alt=""><img src="img/houm-2.jpg" alt=""><img src="img/legalfit-3.jpg" alt=""><img src="img/yam-3.jpg" alt=""><img src="img/achs-2.jpg" alt=""><img src="images/javier.jpg" alt=""></div>
+  <nav class="dock" aria-label="Principal">
+    <a href="#proyectos">Proyectos</a>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="archivo.html">Archivo</a>
+    <a class="talk" href="mailto:jghrt91@gmail.com"><b>Hablemos</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12h-9l-5 4v-4H4z"/></svg></a>
+  </nav>
+  <div class="edge" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="veil" aria-hidden="true"></div>
+
   <main>
-    <h2 class="section-title">Mi trabajo</h2>
-    <article class="project" id="banco-ripley">
-      <div class="strip" tabindex="0" role="group" aria-label="Imágenes de Banco Ripley">
-        <img src="images/inicio-banco-ripley-1.jpg" alt="Banco Ripley, imagen 1 de 3">
-        <img src="images/inicio-banco-ripley-2.jpg" alt="Banco Ripley, imagen 2 de 3">
-        <img src="images/inicio-banco-ripley-3.jpg" alt="Banco Ripley, imagen 3 de 3">
-      </div>
-      <div class="project-info">
-        <h3>Banco Ripley</h3>
-        <div>
-          <p>Banco Digital de origen retail con operación en Chile y Perú, que compite en el segmento de neobanca impulsando nuevas funcionalidades y la mejora continua de la experiencia de usuario. Con más de 1 millón de clientes digitales activos y un crecimiento sostenido de doble dígito (superior al 120% en algunos períodos), ha fortalecido su posición en la banca digital regional mediante agilidad tecnológica y diseño centrado en el usuario.</p>
-          <a class="button" href="banco-ripley.html">Ver Proyecto <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
+    <div class="top">
+      <section class="hero">
+        <div class="hero-photo"><img src="images/javier.jpg" alt="Retrato de Javier García-huidobro"><div class="glow" aria-hidden="true"><i></i><i></i></div></div>
+      </section>
+      <div class="light" aria-hidden="true"><canvas class="orbs"></canvas></div>
+      <div class="hero-text"><div class="hero-pin">
+        <div class="hero-bar">
+          <a class="brand" href="#inicio" aria-label="Javier García-huidobro, inicio"><span>Javier</span><span>García</span><span>-huidobro</span></a>
+          <a class="mail" href="mailto:jghrt91@gmail.com">jghrt91@gmail.com</a>
+          <nav class="hero-links" aria-label="Secciones"><a href="#proyectos">Proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="archivo.html">Archivo</a></nav>
         </div>
-      </div>
-    </article>
-    <article class="project" id="legalfit">
-      <div class="strip" tabindex="0" role="group" aria-label="Imágenes de Legalfit">
-        <img src="images/inicio-legalfit-1.jpg" alt="Legalfit, imagen 1 de 3" loading="lazy">
-        <img src="images/inicio-legalfit-2.jpg" alt="Legalfit, imagen 2 de 3" loading="lazy">
-        <img src="images/inicio-legalfit-3.jpg" alt="Legalfit, imagen 3 de 3" loading="lazy">
-      </div>
-      <div class="project-info">
-        <h3>Legalfit</h3>
-        <div>
-          <p>Legaltech con operación en Chile y España, enfocada en derecho del consumidor y sobreendeudamiento, que acerca la asesoría legal a las personas con un lenguaje claro y transparente. Con más de 10.000 clientes atendidos, ha escalado su impacto combinando tecnología y expertise legal para democratizar el acceso a servicios jurídicos.</p>
-          <a class="button" href="legalfit.html">Ver Proyecto <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
+        <h1 class="sr">Javier García-huidobro: dirección de proyecto y diseño de experiencia</h1>
+        <div class="hero-title">
+          <div class="row"><span aria-hidden="true"><span class="rise">Dirección</span></span></div>
+          <div class="row"><p class="hero-intro fade">Hola, soy Javier. Diseño y dirijo productos digitales de punta a punta, desde el discovery hasta el delivery.</p><span aria-hidden="true"><span class="rise">diseño</span></span></div>
+          <div class="row"><span aria-hidden="true"><span class="rise">&amp; experiencia</span></span><a class="arrow" href="#que-hago" aria-label="Bajar"><svg viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 1v25.500M2 16.500c5.500 0 10 4.500 10 10 0-5.500 4.500-10 10-10"/></svg></a></div>
         </div>
-      </div>
-    </article>
-    <article class="project" id="houm">
-      <div class="strip" tabindex="0" role="group" aria-label="Imágenes de Houm">
-        <img src="images/inicio-houm-1.jpg" alt="Houm, imagen 1 de 3" loading="lazy">
-        <img src="images/inicio-houm-2.jpg" alt="Houm, imagen 2 de 3" loading="lazy">
-        <img src="images/inicio-houm-3.jpg" alt="Houm, imagen 3 de 3" loading="lazy">
-      </div>
-      <div class="project-info">
-        <h3>Houm</h3>
-        <div>
-          <p>Plataforma PropTech con operación en Chile, Colombia y México que conecta a propietarios y arrendatarios, simplificando el arriendo de propiedades sin procesos engorrosos ni exceso de papeleo. Ha levantado más de USD 50 millones en rondas de inversión, incluida una Serie A de USD 35 millones liderada por fondos globales, lo que respalda su expansión y crecimiento en LatAm. Su propuesta agiliza la ocupación de propiedades de inversión y ofrece mayor seguridad a los propietarios mediante garantías frente a impagos.</p>
-          <a class="button" href="houm.html">Ver Proyecto <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
+        <div class="hero-foot"><span>Barcelona, España</span><span>Desliza</span></div>
+      </div></div>
+      <section class="what wrap" id="que-hago" data-pin>
+        <div class="what-text">
+          <p class="tag">[ Qué hago ]</p>
+          <h2 class="big fill">Productos digitales claros y confiables, diseñados para personas reales.</h2>
+          <p class="note">Banca, legaltech, proptech, salud y comunidad.</p>
         </div>
-      </div>
-    </article>
-    <article class="project" id="achs">
-      <div class="strip" tabindex="0" role="group" aria-label="Imágenes de ACHS">
-        <img src="images/inicio-achs-1.jpg" alt="ACHS, imagen 1 de 3" loading="lazy">
-        <img src="images/inicio-achs-2.jpg" alt="ACHS, imagen 2 de 3" loading="lazy">
-        <img src="images/inicio-achs-3.jpg" alt="ACHS, imagen 3 de 3" loading="lazy">
-      </div>
-      <div class="project-info">
-        <h3>ACHS</h3>
-        <div>
-          <p>La Asociación Chilena de Seguridad (ACHS) es una mutual de seguridad con más de 1 millón de afiliados y presencia en las 16 regiones de Chile, que protege a las personas trabajadoras frente a accidentes del trabajo y enfermedades profesionales. Brinda atención médica oportuna, apoyo en la recuperación y acompañamiento en la prevención de riesgos para promover entornos laborales más seguros.</p>
-          <a class="button" href="achs.html">Ver Proyecto <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
-        </div>
-      </div>
-    </article>
-    <article class="project" id="yam">
-      <div class="strip" tabindex="0" role="group" aria-label="Imágenes de Yam">
-        <img src="images/inicio-yam-1.jpg" alt="Yam, imagen 1 de 3" loading="lazy">
-        <img src="images/inicio-yam-2.jpg" alt="Yam, imagen 2 de 3" loading="lazy">
-        <img src="images/inicio-yam-3.jpg" alt="Yam, imagen 3 de 3" loading="lazy">
-      </div>
-      <div class="project-info">
-        <h3>Yam</h3>
-        <div>
-          <p>Es una app de asistencia emocional para momentos de crisis.
-Con un botón de emergencia puedes contactar a tu red de apoyo o a un contacto de confianza. También puedes auto asistirte con ayuda de una IA que te guía en ejercicios de respiración y te muestra contenidos relajantes según tus preferencias.</p>
-          <a class="button" href="yam.html">Ver Proyecto <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
-        </div>
-      </div>
-    </article>
-    <article class="project" id="todes">
-      <div class="strip" tabindex="0" role="group" aria-label="Imágenes de Todes">
-        <img src="images/inicio-todes-1.jpg" alt="Todes, imagen 1 de 3" loading="lazy">
-        <img src="images/inicio-todes-2.jpg" alt="Todes, imagen 2 de 3" loading="lazy">
-        <img src="images/inicio-todes-3.jpg" alt="Todes, imagen 3 de 3" loading="lazy">
-      </div>
-      <div class="project-info">
-        <h3>Todes</h3>
-        <div>
-          <p>Es una app que conecta productos y servicios ofrecidos por la comunidad LGBTIQ+.
-Te permite descubrir emprendimientos locales, contratar servicios de forma directa y apoyar la empleabilidad dentro de la comunidad. Además, impulsa un consumo más consciente, poniendo en valor la diversidad y el talento de cada persona.</p>
-          <a class="button" href="todes.html">Ver Proyecto <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
-        </div>
-      </div>
-    </article>
-    <section class="results split">
-      <h2>Resultados</h2>
-      <div>
-        <ul>
-          <li><strong>20+</strong>Features diseñadas y lanzadas en producción</li>
-          <li><strong>8+</strong>Proyectos end-to-end liderados<br>(discovery → release)</li>
-          <li><strong>10+</strong>Proyectos cross-team coordinados</li>
-        </ul>
-        <a class="button" href="about.html">Sobre mí <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
+        <div class="floats">
+          <a href="banco-ripley.html" aria-label="Banco Ripley"><img src="img/banco-ripley-logo.jpg" alt="" loading="lazy"></a>
+          <a href="houm.html" aria-label="Houm"><img src="images/inicio-houm-1.jpg" alt="" loading="lazy"></a>
+          <a href="yam.html" aria-label="Yam"><img src="images/inicio-yam-2.jpg" alt="" loading="lazy"></a>
+          <a href="legalfit.html" aria-label="Legalfit"><img src="images/inicio-legalfit-1.jpg" alt="" loading="lazy"></a>
+          <a href="achs.html" aria-label="ACHS"><img src="images/inicio-achs-2.jpg" alt="" loading="lazy"></a>
+          </div>
+      </section>
+    </div>
+
+    <section class="work" id="proyectos">
+      <div class="work-head wrap"><h2 class="huge rise">Proyectos.</h2><p class="tag">[ Casos de estudio ]</p></div>
+      <div class="cases">
+        <article class="case wrap">
+          <a class="case-link" href="banco-ripley.html">
+            <div class="shot"><img class="on" src="images/inicio-banco-ripley-1.jpg" alt=""><img src="images/inicio-banco-ripley-2.jpg" alt=""><img src="img/banco-ripley-logo.jpg" alt="">
+              <div class="peek" aria-hidden="true"><img src="img/banco-ripley-2.jpg" alt=""><span class="btn">Ver caso <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></span></div>
+            </div>
+            <div class="case-info">
+              <span class="num" aria-hidden="true">1</span>
+              <h3><span class="tag client">Banco Ripley</span>Banca digital para más de 1 millón de clientes</h3>
+              <div class="case-foot"><p>Product Design, Design Systems, Discovery</p></div>
+            </div>
+          </a>
+          <a class="next" href="#proyectos" data-next="1">Siguiente proyecto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg></a>
+        </article>
+        <article class="case wrap">
+          <a class="case-link" href="legalfit.html">
+            <div class="shot"><img class="on" src="images/inicio-legalfit-1.jpg" alt="" loading="lazy"><img src="images/inicio-legalfit-2.jpg" alt="" loading="lazy"><img src="img/legalfit-asesoria.jpg" alt="" loading="lazy">
+              <div class="peek" aria-hidden="true"><img src="img/legalfit-2.jpg" alt=""><span class="btn">Ver caso <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></span></div>
+            </div>
+            <div class="case-info">
+              <span class="num" aria-hidden="true">2</span>
+              <h3><span class="tag client">Legalfit</span>Asesoría legal con un lenguaje claro y cercano</h3>
+              <div class="case-foot"><p>Project Management, Branding, Web</p></div>
+            </div>
+          </a>
+          <a class="next" href="#proyectos" data-next="2">Siguiente proyecto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg></a>
+        </article>
+        <article class="case wrap">
+          <a class="case-link" href="houm.html">
+            <div class="shot"><img class="on" src="images/inicio-houm-1.jpg" alt="" loading="lazy"><img src="images/inicio-houm-2.jpg" alt="" loading="lazy"><img src="images/houm-5.jpg" alt="" loading="lazy">
+              <div class="peek" aria-hidden="true"><img src="img/houm-2.jpg" alt=""><span class="btn">Ver caso <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></span></div>
+            </div>
+            <div class="case-info">
+              <span class="num" aria-hidden="true">3</span>
+              <h3><span class="tag client">Houm</span>Arrendar propiedades sin exceso de papeleo</h3>
+              <div class="case-foot"><p>Product Design, User Research, Design Systems</p></div>
+            </div>
+          </a>
+          <a class="next" href="#proyectos" data-next="3">Siguiente proyecto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg></a>
+        </article>
+        <article class="case wrap">
+          <a class="case-link" href="achs.html">
+            <div class="shot"><img class="on" src="images/inicio-achs-1.jpg" alt="" loading="lazy"><img src="images/inicio-achs-2.jpg" alt="" loading="lazy"><img src="images/achs-5.jpg" alt="" loading="lazy">
+              <div class="peek" aria-hidden="true"><img src="img/achs-2.jpg" alt=""><span class="btn">Ver caso <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></span></div>
+            </div>
+            <div class="case-info">
+              <span class="num" aria-hidden="true">4</span>
+              <h3><span class="tag client">ACHS</span>Ingreso de accidentes laborales sin esperas</h3>
+              <div class="case-foot"><p>Product Design, User Research, App</p></div>
+            </div>
+          </a>
+          <a class="next" href="#proyectos" data-next="4">Siguiente proyecto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg></a>
+        </article>
+        <article class="case wrap">
+          <a class="case-link" href="yam.html">
+            <div class="shot"><img class="on" src="images/inicio-yam-1.jpg" alt="" loading="lazy"><img src="images/inicio-yam-2.jpg" alt="" loading="lazy"><img src="images/yam-3.jpg" alt="" loading="lazy">
+              <div class="peek" aria-hidden="true"><img src="img/yam-2.jpg" alt=""><span class="btn">Ver caso <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></span></div>
+            </div>
+            <div class="case-info">
+              <span class="num" aria-hidden="true">5</span>
+              <h3><span class="tag client">Yam</span>Asistencia emocional para momentos de crisis</h3>
+              <div class="case-foot"><p>Product Design, User Research, App</p></div>
+            </div>
+          </a>
+          <a class="next" href="#proyectos" data-next="5">Siguiente proyecto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg></a>
+        </article>
+        <article class="case wrap">
+          <a class="case-link" href="todes.html">
+            <div class="shot"><img class="on" src="images/inicio-todes-1.jpg" alt="" loading="lazy"><img src="images/inicio-todes-2.jpg" alt="" loading="lazy"><img src="img/todes-ficha.jpg" alt="" loading="lazy">
+              <div class="peek" aria-hidden="true"><img src="img/todes-2.jpg" alt=""><span class="btn">Ver caso <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></span></div>
+            </div>
+            <div class="case-info">
+              <span class="num" aria-hidden="true">6</span>
+              <h3><span class="tag client">Todes</span>Productos y servicios de la comunidad LGBTIQ+</h3>
+              <div class="case-foot"><p>Product Design, User Research, App</p></div>
+            </div>
+          </a>
+          <a class="next" href="#proyectos" data-next="6">Resultados <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg></a>
+        </article>
       </div>
     </section>
-  </main>
-  <footer class="contact" id="contacto">
-    <h2>Contacto</h2>
-    <div class="contact-grid">
-      <p class="name">Javier<br>García-<br>huidobro.</p>
-      <div>
-        <h3>OFFICE</h3>
-        <p>Barcelona, España</p>
-        <p>Permiso de trabajo vigente<small>Residencia legal en España.</small></p>
-        <div class="reach">
-          <h3>CONTACT</h3>
-          <a href="mailto:jghrt91@gmail.com">jghrt91@gmail.com</a>
+
+    <section class="results" id="resultados">
+      <div class="results-title"><p class="tag">[ Resultados ]</p><h2><span class="rise">Los</span><br><span class="rise">resultados</span><br><span class="rise">hablan</span></h2></div>
+      <div class="quotes">
+        <div class="quote"><strong>20+</strong><p>Features diseñadas y lanzadas en producción</p></div>
+        <div class="quote"><strong>8+</strong><p>Proyectos end-to-end liderados<small>Discovery → release</small></p></div>
+        <div class="quote"><strong>10+</strong><p>Proyectos cross-team coordinados</p></div>
+      </div>
+    </section>
+
+    <div class="lens" aria-hidden="true"><i></i><i></i></div>
+
+    <section class="about wrap" id="sobre-mi">
+      <div class="start">
+        <p class="tag">[ Perfil ]</p>
+        <h2 class="big fill">Soy Javier, Project Manager &amp; Senior Product Designer. Conecto la experiencia de usuario con impacto real.</h2>
+        <div class="pic fade"><img src="images/javier.jpg" alt="Javier García-huidobro sonriendo con los brazos cruzados" loading="lazy"></div>
+        <div class="txt fade" style="--d:120ms">
+          <p>Vengo del diseño gráfico y hoy trabajo entre el diseño de producto y la dirección de proyectos, en banca, legaltech, proptech y salud.</p>
+          <p>Diseño para humanos y agentes de IA, con visión de MVP: discovery, prototipos, design systems, trabajo con developers y QA de diseño.</p>
+          <p>Vivo en Barcelona, con residencia legal y permiso de trabajo vigente en España.</p>
         </div>
       </div>
+      <div class="block"><h3 class="tag">[ Experiencia ]</h3><ul class="jobs">
+        <li class="fade"><b>Dogfy</b><span>Product Designer</span><span class="place">Barcelona, ES</span><span>2026 – Actualmente</span></li><li class="fade"><b>Banco Ripley</b><span>Product Designer</span><span class="place">Santiago, CL</span><span>2021 – 2026</span></li><li class="fade"><b>Legalfit</b><span>Project Manager</span><span class="place">Barcelona, ES</span><span>2025</span></li><li class="fade"><b>Houm</b><span>Product Designer</span><span class="place">Santiago, CL</span><span>2020 – 2021</span></li><li class="fade"><b>Asociación Chilena de Seguridad</b><span>Product Designer</span><span class="place">Santiago, CL</span><span>2019 – 2020</span></li><li class="fade"><b>Membrana Estudio</b><span>UI Designer</span><span class="place">Santiago, CL</span><span>2017 – 2019</span></li><li class="fade"><b>CorpArtes</b><span>Project Manager</span><span class="place">Santiago, CL</span><span>2017</span></li>
+      </ul></div>
+      <div class="block"><p class="tag">[ Lo que mejor hago ]</p><div class="services">
+        <div class="fade" style="--d:0ms"><h3>UX &amp; Product Strategy</h3><ul><li>User Research &amp; Insights</li><li>IA &amp; Journey Mapping</li><li>Product Discovery &amp; Validation</li></ul></div><div class="fade" style="--d:90ms"><h3>Product Design (UX/UI)</h3><ul><li>Responsive (Web &amp; Mobile)</li><li>Prototyping (Low &amp; High Fidelity)</li><li>Design Systems</li></ul></div><div class="fade" style="--d:180ms"><h3>Agile Delivery &amp; Stakeholders</h3><ul><li>Agile Delivery (Scrum / Kanban)</li><li>Roadmap &amp; Prioritization</li><li>Stakeholder Management</li></ul></div><div class="fade" style="--d:270ms"><h3>Handoff &amp; Implementation</h3><ul><li>Design Handoff to Engineering</li><li>QA Support &amp; UX Reviews</li><li>Dev Collaboration &amp; Iteration</li></ul></div>
+      </div></div>
+      <div class="block"><p class="tag">[ Educación ]</p><div class="edu">
+        <div class="fade" style="--d:0ms"><h3>Master Project Management</h3><p>EAE Business School, España<br>2024 – 2025</p></div><div class="fade" style="--d:90ms"><h3>Diplomado en Estrategias y Experiencias Digitales</h3><p>Universidad Católica, Chile<br>2021</p></div><div class="fade" style="--d:180ms"><h3>Diseño UX/UI</h3><p>Desafío Latam, Chile<br>2020</p></div><div class="fade" style="--d:270ms"><h3>Diseño Gráfico</h3><p>Universidad Diego Portales, Chile<br>2010 – 2015</p></div>
+      </div>
+      <div class="skills"><p>Figma, FigJam / Miro, Design Systems, Design Tokens, Jira / Confluence, Agile / Scrum, QA de diseño, comunicación y storytelling, negociación de prioridades.</p><a class="ulink" href="https://www.linkedin.com/in/javier-garcia-huidobro-082605123/" target="_blank" rel="noopener">Ver LinkedIn</a></div></div>
+    </section>
+
+    <section class="together" aria-labelledby="cierre">
+      <div class="deep" aria-hidden="true"><img data-z="0.02" src="img/banco-ripley-2.jpg" alt="" loading="lazy" style="left:8%;top:14%;--w:19;opacity:1"><img data-z="0.16" src="img/houm-3.jpg" alt="" loading="lazy" style="left:46%;top:6%;--w:15;opacity:0.45"><img data-z="0.05" src="img/yam-2.jpg" alt="" loading="lazy" style="left:75%;top:16%;--w:18;opacity:1"><img data-z="0.22" src="img/legalfit-5.jpg" alt="" loading="lazy" style="left:3%;top:30%;--w:17;opacity:0.35"><img data-z="0.2" src="img/achs-2.jpg" alt="" loading="lazy" style="left:84%;top:31%;--w:14;opacity:0.4"><img data-z="0.3" src="img/todes-3.jpg" alt="" loading="lazy" style="left:36%;top:24%;--w:14;opacity:0.3"><img data-z="0.12" src="img/houm-6.jpg" alt="" loading="lazy" style="left:58%;top:38%;--w:16;opacity:0.4"><img data-z="0.26" src="img/legalfit-2.jpg" alt="" loading="lazy" style="left:13%;top:52%;--w:12;opacity:0.35"><img data-z="0.28" src="img/banco-ripley-6.jpg" alt="" loading="lazy" style="left:72%;top:50%;--w:13;opacity:0.4"><img data-z="0.2" src="img/achs-5.jpg" alt="" loading="lazy" style="left:37%;top:60%;--w:11;opacity:0.35"><img data-z="0.04" src="img/todes-2.jpg" alt="" loading="lazy" style="left:13%;top:66%;--w:19;opacity:1"><img data-z="0.14" src="img/yam-5.jpg" alt="" loading="lazy" style="left:44%;top:75%;--w:13;opacity:0.5"><img data-z="0.03" src="img/houm-2.jpg" alt="" loading="lazy" style="left:72%;top:67%;--w:20;opacity:1"></div>
+      <div class="center"><h2 id="cierre">Conectemos para llevar tu producto digital al siguiente nivel.</h2>
+        <div class="btns"><a class="talk" href="mailto:jghrt91@gmail.com"><b>Hablemos</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12h-9l-5 4v-4H4z"/></svg></a><a class="btn dark" href="archivo.html">Ver el archivo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div></div>
+    </section>
+  </main>
+  <footer class="foot wrap">
+    <div class="foot-top">
+      <a class="brand" href="#inicio" aria-label="Javier García-huidobro, inicio"><span>Javier</span><span>García</span><span>-huidobro</span></a>
       <div>
-        <h3>SOCIAL</h3>
-        <a class="linkedin" href="https://www.linkedin.com/in/javier-garcia-huidobro-082605123/" target="_blank" rel="noopener">LinkedIn</a>
+        <h2>¿Empezamos?</h2>
+        <a class="mail" href="mailto:jghrt91@gmail.com">jghrt91@gmail.com</a>
       </div>
     </div>
-    <p class="big">Product Designer</p>
+    <div class="foot-mid">
+      <div>
+        <p class="tag">Sitio</p>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#resultados">Resultados</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="archivo.html">Archivo</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="tag">Contacto</p>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/javier-garcia-huidobro-082605123/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:jghrt91@gmail.com">Correo</a></li>
+        </ul>
+      </div>
+      <div class="foot-cards">
+        <p class="chip">Barcelona, España</p>
+        <p class="chip">Permiso de trabajo vigente</p>
+      </div>
+    </div>
+    <div class="foot-end"><span>Javier García-huidobro</span><a href="#inicio">Volver arriba</a></div>
   </footer>
 </body>
 </html>
