@@ -1,4 +1,4 @@
-/* Portafolio v2 — tema oscuro con movimiento */
+/* Portafolio — tema oscuro con movimiento */
 :root {
   --bg: #02040d;
   --bg-2: #0a1022;
@@ -434,7 +434,7 @@ p { text-wrap: pretty; } /* sin palabras sueltas en la última línea */
   /* Prolonga el fondo del estudio: la franja superior de la foto, reflejada y estirada */
   .hero-photo::before {
     content: ""; position: absolute; inset: 0 0 auto; height: calc(var(--air) + 1px); transform: scaleY(-1); filter: brightness(.78);
-    background: url(../images/javier.jpg) 50% 0 / calc(var(--pic) * 1.0113) calc(var(--air) * 22) no-repeat;
+    background: url(images/javier.jpg) 50% 0 / calc(var(--pic) * 1.0113) calc(var(--air) * 22) no-repeat;
   }
   .js .hero-photo img { transform: none; }
   .js .hero-photo::before { opacity: 0; transition: opacity 1.4s ease; }
