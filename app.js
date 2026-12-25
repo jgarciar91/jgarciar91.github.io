@@ -261,21 +261,6 @@
     p[(n + 1) % p.length].classList.add('on');
   }), 2600);
 
-  /* Recuadro que sigue al cursor */
-  if (mouse) $$('.shot').forEach(s => {
-    const peek = $('.peek', s);
-    let x = 0, y = 0, tx = 0, ty = 0, on = false;
-    const run = () => {
-      x += (tx - x) * .14; y += (ty - y) * .14;
-      peek.style.transform = `translate(${x}px, ${y}px)`;
-      if (on || Math.abs(tx - x) > .5) requestAnimationFrame(run);
-    };
-    const at = e => { const r = s.getBoundingClientRect(); tx = e.clientX - r.left; ty = e.clientY - r.top; };
-    s.addEventListener('pointerenter', e => { at(e); x = tx; y = ty; on = true; run(); peek.classList.add('on'); });
-    s.addEventListener('pointermove', at);
-    s.addEventListener('pointerleave', () => { on = false; peek.classList.remove('on'); });
-  });
-
   /* Brillo de las tarjetas */
   if (mouse) $$('.chip').forEach(c => {
     c.addEventListener('pointermove', e => {
