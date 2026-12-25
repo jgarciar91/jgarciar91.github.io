@@ -117,7 +117,7 @@
   });
   addEventListener('pageshow', e => { if (e.persisted) root.classList.remove('leaving'); });
 
-  /* Formas orgánicas de luz difusa que se deforman, de la portada a «Qué hago» (WebGL) */
+  /* Formas orgánicas de luz difusa: nacen al dejar la portada y se colocan sobre «Qué hago» (WebGL) */
   (function orbs() {
     const cv = $('.orbs');
     const gl = cv && cv.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false });
@@ -181,7 +181,8 @@
           (h - (cy + Math.cos(s * .17 + i) * r * .1 + y * (14 + i * 10))) * k,
           r * k];
       }));
-      gl.uniform1f(uS, .82 + .18 * m); /* algo más tenue tras el titular */
+      const on = clamp((p - .04) / .5);
+      gl.uniform1f(uS, on * on * (3 - 2 * on)); /* la portada queda limpia: la luz nace al bajar */
       gl.uniform1f(uE, 1 - p + (small ? .33 : .37) + (1 - p) * .3);
       gl.uniform1f(uH, cv.height);
       gl.uniform1f(uT, s);
@@ -217,15 +218,15 @@
       const n = f.chars.length, edge = 10;
       f.chars.forEach((c, i) => c.style.setProperty('--o', clamp((p * (n + edge) - i) / edge, .13, 1).toFixed(2)));
     }
-    if (what && scrollY < vh * 1.2) what.style.setProperty('--veil', clamp(scrollY / vh * 3).toFixed(3));
+    if (what) what.style.setProperty('--veil', clamp(scrollY / vh * 3).toFixed(3));
     if (heroPin) {
       const o = clamp(1.05 - scrollY / vh * 2.2);
       heroPin.style.opacity = o;
       heroPin.style.visibility = o ? '' : 'hidden';
     }
     if (!still) {
-      if (heroTitle && scrollY < vh * 1.1) {
-        const p = scrollY / vh;
+      if (heroTitle) {
+        const p = Math.min(scrollY / vh, 1.1); /* con tope, para que un salto rápido también deje el estado final */
         heroTitle.style.transform = `translateY(${p * -9}vh)`;
         heroPhoto.style.opacity = 1 - p * .6;
         heroFoot.style.opacity = clamp(1 - p * 5);
@@ -270,9 +271,9 @@
       if (on || Math.abs(tx - x) > .5) requestAnimationFrame(run);
     };
     const at = e => { const r = s.getBoundingClientRect(); tx = e.clientX - r.left; ty = e.clientY - r.top; };
-    s.addEventListener('pointerenter', e => { at(e); x = tx; y = ty; on = true; run(); });
+    s.addEventListener('pointerenter', e => { at(e); x = tx; y = ty; on = true; run(); peek.classList.add('on'); });
     s.addEventListener('pointermove', at);
-    s.addEventListener('pointerleave', () => { on = false; });
+    s.addEventListener('pointerleave', () => { on = false; peek.classList.remove('on'); });
   });
 
   /* Brillo de las tarjetas */
