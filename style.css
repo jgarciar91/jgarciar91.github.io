@@ -129,6 +129,16 @@ a { color: inherit; text-decoration: none; }
 .dock:has(> a:not(.talk):hover) > a:not(.talk):not(:hover) { opacity: .45; }
 .dock > a:not(.talk):hover, .dock > a[aria-current] { color: var(--ink); }
 
+/* Selector de idioma ES / EN */
+.lang { display: inline-flex; align-items: center; font-size: 14px; line-height: 1; font-weight: 600; white-space: nowrap; pointer-events: auto; }
+.lang > * { padding: 15px 7px; color: var(--ink-soft); transition: color .3s; }
+.lang > * + * { position: relative; }
+.lang > * + *::before { content: ""; position: absolute; left: 0; top: 50%; width: 1px; height: 12px; margin-top: -6px; background: currentColor; opacity: .4; }
+.lang [aria-current] { color: var(--ink); font-weight: 800; }
+.lang a:hover { color: var(--ink); }
+.dock .lang { margin: 0 8px 0 4px; }
+.top-lang, .archive-bar .lang { display: none; } /* en escritorio ya está en la barra */
+
 .talk {
   position: relative; display: inline-flex; align-items: center; justify-content: center;
   width: 148px; height: 52px; overflow: hidden; flex: none;
@@ -340,6 +350,8 @@ p { text-wrap: pretty; } /* sin palabras sueltas en la última línea */
 .foot-cards .chip { width: 176px; height: 176px; padding: 24px; margin: 0; font-size: 15px; }
 .foot-end { display: flex; justify-content: space-between; margin-top: 60px; padding: 28px 0 72px; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink); }
 .foot-end a:hover { color: var(--ink); }
+.foot-end { align-items: center; }
+.foot-end .lang { margin-block: -15px; }
 
 /* ---------- Página de proyecto ---------- */
 .page { position: relative; padding-top: 72px; }
@@ -406,7 +418,11 @@ p { text-wrap: pretty; } /* sin palabras sueltas en la última línea */
   .together .talk { display: none; }
   .archive-bar { inset: 0 0 auto; height: 96px; padding: 14px var(--pad) 0; align-items: flex-start; z-index: 46; font-weight: 600; background: linear-gradient(var(--bg) 40%, transparent); }
   .foot-end { padding-bottom: 100px; }
-  .dock > a:not(.talk) { display: none; }
+  .dock > a:not(.talk), .dock .lang { display: none; }
+  .hero-links .lang { justify-self: end; margin: 4px -7px 0 0; font-size: 15px; }
+  .hero-links .lang > * { padding: 9px 7px; }
+  .top-lang { display: inline-flex; position: absolute; right: calc(var(--pad) - 7px); top: -7px; }
+  .archive-bar .lang { display: inline-flex; margin-top: -4px; }
   .top {
     --fs: min(10.5vw, 7.2vh); --low: 112px; --vh: 100vh;
     --text: calc(var(--vh) - var(--low) - var(--fs) * 3.86 - 98px); /* dónde empieza el texto */

@@ -61,6 +61,19 @@
     });
   } else start();
 
+  /* Al cambiar de idioma se vuelve al mismo punto de la página */
+  try {
+    const at = +sessionStorage.at;
+    sessionStorage.removeItem('at');
+    if (at > 0) {
+      const back = () => scrollTo({ top: at * (root.scrollHeight - innerHeight), behavior: 'instant' });
+      back();
+      const y = scrollY;
+      /* Al terminar de cargar puede cambiar la altura; no se mueve si la persona ya se ha desplazado */
+      if (document.readyState !== 'complete') addEventListener('load', () => { if (Math.abs(scrollY - y) < 2) back(); }, { once: true });
+    }
+  } catch (_) {}
+
   /* Desplazamiento suave con rueda */
   let target = scrollY, moving = false;
   const max = () => root.scrollHeight - innerHeight;
@@ -95,6 +108,7 @@
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target) return;
     const url = new URL(a.href, location.href);
     if (url.origin !== location.origin) return;
+    if (a.closest('.lang')) try { sessionStorage.at = scrollY / Math.max(1, max()); } catch (_) {}
     if (a.dataset.next) {
       e.preventDefault();
       const list = $('.cases'), n = +a.dataset.next;
