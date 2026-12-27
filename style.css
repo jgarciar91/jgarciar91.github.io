@@ -368,6 +368,9 @@ p { text-wrap: pretty; } /* sin palabras sueltas en la última línea */
 .meta dt, .sec h2 { font-size: 18px; line-height: 1.3; font-weight: 700; }
 .meta dt { margin-bottom: 14px; }
 .meta dd { color: var(--ink-soft); line-height: 1.3; padding: 3px 0; }
+.pais { white-space: nowrap; }
+.pais + .pais { margin-left: .2em; }
+.pais img { display: inline-block; width: .875em; height: .875em; margin-right: .3em; border-radius: 50%; vertical-align: -.09em; }
 .im { overflow: hidden; border-radius: 16px; background: var(--bg-2); }
 .im img { width: 100%; height: auto; will-change: transform; }
 .anim { width: min(100%, 86vh); margin-inline: auto; }
@@ -486,9 +489,10 @@ p { text-wrap: pretty; } /* sin palabras sueltas en la última línea */
   .start .pic { min-height: 0; aspect-ratio: 5 / 4; }
   .start .txt { grid-template-columns: 1fr; gap: 16px; margin-top: 0; }
   .block { margin-top: 88px; }
-  .jobs li { grid-template-columns: 1fr auto; gap: 4px 16px; padding: 20px 0; }
+  .jobs li { grid-template-columns: auto 1fr auto; gap: 4px 16px; padding: 20px 0; }
   .jobs b { grid-area: 1 / 1; }
-  .jobs .place { grid-area: 1 / 2; align-self: end; text-align: right; }
+  .jobs .place { grid-area: 1 / 2 / auto / span 2; align-self: end; text-align: right; text-wrap: balance; }
+  .jobs b + span { grid-area: 2 / 1 / auto / span 2; }
   .skills { flex-direction: column; align-items: flex-start; }
 
   .huge { font-size: 12.8vw; }
