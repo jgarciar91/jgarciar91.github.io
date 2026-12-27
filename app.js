@@ -38,6 +38,17 @@
   }), { rootMargin: '0px 0px -8% 0px' });
   const watch = () => $$('.rise, .fade').forEach(e => io.observe(e));
 
+  /* Animaciones de proyecto: se cargan al acercarse y solo se mueven a la vista; un clic las pausa */
+  $$('.anim video').forEach(v => {
+    if (still) { v.controls = true; return; }
+    let stop = false;
+    new IntersectionObserver(([e]) => {
+      if (e.isIntersecting && !stop) v.play().catch(err => { if (err.name !== 'AbortError') v.controls = true; });
+      else v.pause();
+    }, { rootMargin: '200px 0px' }).observe(v);
+    v.addEventListener('click', () => { stop = !v.paused; stop ? v.pause() : v.play(); });
+  });
+
   /* Cargador: solo en la primera visita de la sesión */
   function start() {
     document.body.classList.add('ready');
