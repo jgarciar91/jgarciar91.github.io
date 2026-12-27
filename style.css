@@ -371,7 +371,9 @@ p { text-wrap: pretty; } /* sin palabras sueltas en la última línea */
 .im { overflow: hidden; border-radius: 16px; background: var(--bg-2); }
 .im img { width: 100%; height: auto; will-change: transform; }
 .anim { width: min(100%, 86vh); margin-inline: auto; }
+.anim.libre { width: 100%; }
 .anim video { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+.anim.libre video { aspect-ratio: 1234 / 1178; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 .gap { margin-top: 32px; }
 .sec { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; padding-block: 112px; }
