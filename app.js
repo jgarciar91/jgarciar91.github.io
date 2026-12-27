@@ -286,16 +286,6 @@
     p[(n + 1) % p.length].classList.add('on');
   }), 2600);
 
-  /* Brillo de las tarjetas */
-  if (mouse) $$('.chip').forEach(c => {
-    c.addEventListener('pointermove', e => {
-      const r = c.getBoundingClientRect();
-      c.style.setProperty('--mx', e.clientX - r.left + 'px');
-      c.style.setProperty('--my', e.clientY - r.top + 'px');
-    });
-    c.addEventListener('pointerleave', () => { c.style.removeProperty('--mx'); c.style.removeProperty('--my'); });
-  });
-
   /* Archivo: mosaico infinito que se arrastra */
   if (plane) {
     const tiles = $$('.tile'), cols = 8, rows = Math.floor(tiles.length / cols);
