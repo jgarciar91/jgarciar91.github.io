@@ -56,19 +56,14 @@
   }
   const loader = $('.loader');
   if (loader && root.classList.contains('loading')) {
-    const pics = $$('img', loader);
-    const ready = Promise.all(pics.map(p => p.decode().catch(() => {})));
-    Promise.race([ready, new Promise(r => setTimeout(r, 2500))]).then(() => {
-      let n = 0;
-      pics[0].classList.add('on');
-      const t = setInterval(() => {
-        n++;
-        if (n < pics.length) { pics[n].classList.add('on'); return; }
-        clearInterval(t);
-        loader.classList.add('out');
-        start();
-        setTimeout(() => root.classList.remove('loading'), 700);
-      }, 260);
+    /* La luz cruza la pantalla y se abre cuando la foto de portada está lista */
+    const photo = $('.hero-photo img');
+    const wait = ms => new Promise(r => setTimeout(r, ms));
+    const ready = photo ? photo.decode().catch(() => {}) : null;
+    Promise.all([wait(800), Promise.race([ready, wait(2500)])]).then(() => {
+      loader.classList.add('out');
+      start();
+      setTimeout(() => root.classList.remove('loading'), 1000);
     });
   } else start();
 

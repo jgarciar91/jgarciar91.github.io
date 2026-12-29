@@ -94,15 +94,18 @@ a { color: inherit; text-decoration: none; }
 .loader { position: fixed; inset: 0; z-index: 100; display: none; background: var(--bg); }
 .loading .loader { display: block; }
 .loading { overflow: hidden; }
-.loader img {
-  position: absolute; left: 50%; top: 50%;
-  width: clamp(180px, 19.5vw, 300px); aspect-ratio: 1;
-  object-fit: cover; opacity: 0;
-  transform: translate(-50%, -50%);
+.loader i {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 45% 50% at 0 50%, rgba(255, 255, 255, .9), rgba(79, 159, 238, .55) 40%, transparent),
+    radial-gradient(ellipse 45% 50% at 100% 50%, rgba(255, 255, 255, .9), rgba(79, 159, 238, .55) 40%, transparent),
+    linear-gradient(transparent, var(--deep) 28%, var(--blue) 42%, #d9edff 50%, var(--blue) 58%, var(--deep) 72%, transparent);
+  transform: scaleY(.006);
+  animation: beam .8s var(--ease) both;
 }
-.loader img.on { opacity: 1; }
-.loader.out { opacity: 0; transition: opacity .7s ease; }
-.loader.out img { transform: translate(-50%, -50%) scale(1.25); transition: transform .7s var(--ease); }
+@keyframes beam { from { transform: scale(0, .006); } }
+.loader.out { opacity: 0; transition: opacity .9s ease .1s; }
+.loader.out i { transform: none; transition: transform 1s var(--ease); }
 
 /* ---------- Cambio de página ---------- */
 .veil {
