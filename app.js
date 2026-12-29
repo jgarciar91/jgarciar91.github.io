@@ -51,6 +51,12 @@
 
   if (still) $$('.vimeo iframe').forEach(f => { f.src = f.src.replace('background=1', 'muted=1'); });
 
+  /* Logotipo que se dibuja al aparecer en pantalla */
+  $$('.logo-fig').forEach(f => {
+    const o = new IntersectionObserver(([e]) => { if (e.isIntersecting) { f.classList.add('on'); o.disconnect(); } }, { threshold: .45 });
+    o.observe(f);
+  });
+
   /* Cargador: solo en la primera visita de la sesión */
   function start() {
     document.body.classList.add('ready');
