@@ -381,6 +381,10 @@ dd:has(.pais) { word-spacing: .12em; }
 .anim.libre { width: 100%; }
 .anim video { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
 .anim.libre video { aspect-ratio: 1234 / 1178; }
+.anim.ancho { width: 100%; }
+.anim.ancho video, .vimeo { aspect-ratio: 3 / 2; }
+.vimeo { position: relative; }
+.vimeo iframe { position: absolute; left: 0; top: 50%; width: 100%; aspect-ratio: 4 / 3; border: 0; transform: translateY(-50%); }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 .gap { margin-top: 32px; }
 .sec { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; padding-block: 112px; }

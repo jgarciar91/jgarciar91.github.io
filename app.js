@@ -49,6 +49,8 @@
     v.addEventListener('click', () => { stop = !v.paused; stop ? v.pause() : v.play(); });
   });
 
+  if (still) $$('.vimeo iframe').forEach(f => { f.src = f.src.replace('background=1', 'muted=1'); });
+
   /* Cargador: solo en la primera visita de la sesión */
   function start() {
     document.body.classList.add('ready');
