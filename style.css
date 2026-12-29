@@ -255,6 +255,8 @@ p { text-wrap: pretty; } /* sin palabras sueltas en la última línea */
 .shot { position: relative; height: var(--s); overflow: hidden; border-radius: var(--radius); background: var(--bg-2); }
 .shot > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .9s ease; }
 .shot > img.on { opacity: 1; }
+.soon { position: absolute; z-index: 1; top: 20px; left: 20px; display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px 10px 13px; border-radius: 99px; background: rgba(2, 4, 15, .82); color: #fff; font-size: 15px; font-weight: 500; line-height: 1; }
+.soon svg { width: 16px; height: 16px; flex: none; }
 .btn {
   display: inline-flex; align-items: center; gap: 14px; padding: 17px 22px; border-radius: 999px;
   background: var(--light); color: var(--bg); font-size: 15px; line-height: 1; font-weight: 700; letter-spacing: -.01em; white-space: nowrap;
@@ -473,6 +475,7 @@ dd:has(.pais) { word-spacing: .12em; }
   .case { position: relative; height: auto; min-height: 0; margin-bottom: 64px; }
   .case-link { --s: calc(100vw - 2 * var(--pad)); grid-template-columns: 1fr; gap: 20px; padding: 0; }
   .num, .next { display: none; }
+  .soon { top: 14px; left: 14px; }
   .case h3 { margin-top: 0; font-size: 25px; max-width: none; }
   .case .client { margin-bottom: 8px; }
   .case-foot { margin-top: 12px; font-size: 15px; }
